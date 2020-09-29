@@ -11,6 +11,10 @@
 - [ ] Использование коллекций
 - [ ] Работа с датой
 
+## Routing
+
+- [ ] Если возможно разделять Site/CRM/Mobile роуты
+
 ## CRUD
 
 [Быстрый старт](https://github.com/AlexFN/test_docs/wiki/CRUD-quick-start)
