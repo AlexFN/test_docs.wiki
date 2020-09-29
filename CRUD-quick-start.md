@@ -155,6 +155,6 @@ class OptionController extends Controller
 
 ```
 Route::middleware(['auth'])->namespace('API')->group(function () {;
-    Route::apiResource('{model}', '{Model}Controller')->only(['index', 'store', 'show', 'update']);
+    Route::apiResource('{model}', {Model}Controller::class)->only(['index', 'store', 'show', 'update']);
 });
 ```
